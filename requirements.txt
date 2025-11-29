@@ -1,0 +1,8 @@
+argparse
+imageio[ffmpeg]
+lpips
+matplotlib
+mmcv==1.6.0
+open3d
+plyfile
+pytorch_msssim
